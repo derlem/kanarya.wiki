@@ -15,4 +15,4 @@
 
 # **Contribution**
 * [Issue Template]()
-* [Meeting Note Template]()
+* [Meeting Note Template](https://github.com/derlem/kanarya/wiki/Meeting-Note-Template)
