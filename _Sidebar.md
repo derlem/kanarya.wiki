@@ -1,7 +1,7 @@
 # **Members**
 * Suzan Üsküdarlı
 * Onur Güngör
-* [Uğurcan Arıkan](https://github.com/bounswe/bounswe2018group3/wiki/U%C4%9Furcan-Ar%C4%B1kan)
+* [Uğurcan Arıkan](https://github.com/ugurcanarikan)
 
 # **Meeting Notes**
 
