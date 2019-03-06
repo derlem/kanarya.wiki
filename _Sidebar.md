@@ -4,7 +4,7 @@
 * [Uğurcan Arıkan](https://github.com/ugurcanarikan)
 
 # **Meeting Notes**
-
+*[Meeting Note #1 - 28.02.2019](https://github.com/derlem/kanarya/wiki/Meeting-Note-%231----28.02.2019)
 # **Project**
 * [Communication Plan](https://github.com/derlem/kanarya/wiki/Communication-Plan)
 
