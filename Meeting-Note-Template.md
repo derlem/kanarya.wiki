@@ -13,11 +13,14 @@
 # 2. Agenda
 * 2.1.  
 
-# 3. Outcomes
+# 3. Discussion
 * 3.1.  
-   * 3.1.1. 
-   * 3.1.2. 
 
-# 4. TO-DO list
+# 4. Outcomes
+* 4.1.  
+   * 4.1.1. 
+   * 4.1.2. 
+
+# 5. TO-DO list
    **Deadline:** dd.MM hh:mm **Assignee:** Uğurcan Arıkan
-* 4.1. 
+* 5.1. 
