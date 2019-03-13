@@ -1,5 +1,5 @@
 # **Members**
-* Suzan Üsküdarlı
+* Suzan Üsküdarlı(https://github.com/uskudarli)
 * Onur Güngör
 * [Uğurcan Arıkan](https://github.com/ugurcanarikan)
 
