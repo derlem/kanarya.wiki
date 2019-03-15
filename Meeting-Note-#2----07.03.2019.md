@@ -22,8 +22,8 @@
 * 4.1. Wiki page of the repository
    * 4.1.1. Link to the corpus will be added
 
-* 4.1. BERT
-   * 4.1.1. Vocabulary file for BERT will be created using Google's [sentencepiece](https://github.com/google/sentencepiece)
+* 4.2. BERT
+   * 4.2.1. Vocabulary file for BERT will be created using Google's [sentencepiece](https://github.com/google/sentencepiece)
    * 4.2.2. Pretraining data will be created 
 
 # 5. TO-DO list
