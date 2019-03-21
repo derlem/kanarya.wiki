@@ -1,6 +1,6 @@
 **Location:** Bogazici University Computer Engineering Building
 
-**Date/Time:** 14.03.2019 / 12:00
+**Date/Time:** 21.03.2019 / 12:00
 
 # Attendees:
 * Suzan Üsküdarlı
@@ -25,11 +25,11 @@
    * 4.1.1. Due to its massive size, corpus will be split into 50 smaller chunks before pretraining
 
 # 5. TO-DO list
-   **Deadline:** 21.03 12:00 **Assignee:** Uğurcan Arıkan
+   **Deadline:** 28.03 12:00 **Assignee:** Uğurcan Arıkan
 * 5.1. Split corpus into smaller pieces of 1.5 million lines each
 
-**Deadline:** 21.03 12:00 **Assignee:** Uğurcan Arıkan
+**Deadline:** 28.03 12:00 **Assignee:** Uğurcan Arıkan
 * 5.2. Create pretraining data for BERT
 
-**Deadline:** 21.03 12:00 **Assignee:** Uğurcan Arıkan
+**Deadline:** 28.03 12:00 **Assignee:** Uğurcan Arıkan
 * 5.3. Run pretraining data on BERT
