@@ -21,7 +21,7 @@
 
 # 4. Outcomes
 * 4.1. BERT pretraining
-   * 4.1.1. Due to its massive size, corpus will be split into 10 smaller chunks during pretraining
+   * 4.1.1. Due to its massive size, corpus will be split into 10 smaller chunks before pretraining
 
 # 5. TO-DO list
    **Deadline:** 21.03 12:00 **Assignee:** Uğurcan Arıkan
