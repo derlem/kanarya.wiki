@@ -1,1 +1,3 @@
 * <a name="sentence"></a> **Sentence**: A set of words that is complete in itself, typically containing a subject and predicate, conveying a statement, question, exclamation, or command, and consisting of a main clause and sometimes one or more subordinate clauses.
+
+* <a name="conjunction"></a> **Conjunction**: A word that syntactically connects other words or larger constituents while also expressing a semantic relationship between them. The conjunction that this project focuses is the Turkish conjunction of "de/da" which gives the meaning of also, too, as well in the sentence.
