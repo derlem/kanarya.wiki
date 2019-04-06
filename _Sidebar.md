@@ -8,6 +8,7 @@
 * [Meeting Note #2 - 07.03.2019](https://github.com/derlem/kanarya/wiki/Meeting-Note-%232----07.03.2019)
 * [Meeting Note #3 - 14.03.2019](https://github.com/derlem/kanarya/wiki/Meeting-Note-%233----14.03.2019)
 * [Meeting Note #4 - 21.03.2019](https://github.com/derlem/kanarya/wiki/Meeting-Note-%234----21.03.2019)
+* [Meeting Note $5 - 28.03.2019](https://github.com/derlem/kanarya/wiki/Meeting-Note-%235---28.03.2019)
 # **Project**
 * [Communication Plan](https://github.com/derlem/kanarya/wiki/Communication-Plan)
 * [Glossary](https://github.com/derlem/kanarya/wiki/Glossary)
