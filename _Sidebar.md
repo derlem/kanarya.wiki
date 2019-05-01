@@ -19,6 +19,7 @@
 # **Research**
 * [BERT](https://github.com/derlem/kanarya/wiki/BERT)
 * [Turkish Grammar](https://github.com/derlem/kanarya/wiki/Turkish-Grammar)
+* [Models](https://github.com/derlem/kanarya/wiki/Models)
 
 # **Contribution**
 * [Issue Template]()
