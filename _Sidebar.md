@@ -1,6 +1,6 @@
 # **Members**
 * [Suzan Uskudarli](https://github.com/uskudarli)
-* Onur Güngör
+* [Onur Güngör](https://github.com/onurgu)
 * [Uğurcan Arıkan](https://github.com/ugurcanarikan)
 
 # **Meeting Notes**
