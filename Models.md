@@ -7,9 +7,19 @@
 | BERT |  |  |  |  | | | | |
 
 ## Models with different learning rates
-| Embedding | Epochs | Hidden size | Learning rate | Mini batch size | rnn layers | f1-score | precision | recall | accuracy
-|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
-| GloVe | 150 |256 | 0.1 | 16 | 2 | 0.7973 | 0.8379 | 0.7605 | 0.6630 |
+### Fixed Parameters:
+
+| Epochs | Hidden size | Mini batch size | rnn layers 
+|:-:|:-:|:-:|:-:|
+| 150 | 256 | 16 | 2 |
+
+### Models
+| Embedding | Learning rate | f1-score | precision | recall | accuracy
+|:-:|:-:|:-:|:-:|:-:|:-:|
+| GloVe | 0.1 | 0.7973 | 0.8379 | 0.7605 | 0.6630 |
+| GloVe | 0.15 | 0.7885 | 0.8276 | 0.7530 | 0.6509 |
+
+
 
 
 
