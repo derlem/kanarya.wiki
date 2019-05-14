@@ -15,7 +15,7 @@
 | 150 | 256 | 16 | 2 |
 
 ### Models
-| Embedding | Learning rate | f1-score | precision | recall | accuracy
+| Embedding | Learning <br> rate | f1-score | precision | recall | accuracy
 |:-:|:-:|:-:|:-:|:-:|:-:|
 | GloVe | 0.05 | 0.8031 | 0.8217 | 0.7853 | 0.6709 |
 | GloVe | 0.1 | 0.7973 | 0.8379 | 0.7605 | 0.6630 |
