@@ -20,6 +20,7 @@
 * [BERT](https://github.com/derlem/kanarya/wiki/BERT)
 * [Turkish Grammar](https://github.com/derlem/kanarya/wiki/Turkish-Grammar)
 * [Models](https://github.com/derlem/kanarya/wiki/Models)
+* [Corpus Statistics](https://github.com/derlem/kanarya/wiki/Corpus--Statistics)
 
 # **Contribution**
 * [Issue Template]()
