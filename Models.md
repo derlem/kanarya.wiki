@@ -29,5 +29,7 @@
 | GloVe and fastText | 0.1 | 0.8334 | 0.8632 | 0.8056 | 0.7144 |
 | GloVe and fastText | 0.15 | 0.8355 | 0.8625 | 0.8101 | 0.7174 |
 | GloVe and fastText | 0.2 | 0.8409 | 0.8769 | 0.8078 | 0.7256 |
+| GloVe(300) and fastText | 0.05 | 0.8264 | 0.8542 | 0.8003 | 0.7041 |
 | GloVe(300) and fastText | 0.2 | __0.8605__ | __0.9055__ | __0.8198__ | __0.7552__ |
 
+ precision: 0.8542 - recall: 0.8003 - accuracy: 0.7041 - f1-score: 0.8264
