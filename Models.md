@@ -33,5 +33,7 @@
 | GloVe(300) and fastText | 0.1 | 0.8374 | 0.8648 | 0.8116 | 0.7202 |
 | GloVe(300) and fastText | 0.15 | 0.8595 | 0.9116 | 0.8131 | 0.7537 |
 | GloVe(300) and fastText | 0.2 | 0.8605 | 0.9055 | 0.8198 | 0.7552 |
+| GloVe(300) and fastText and word2vec| 0.15 | 0.8597 | 0.9074 | 0.8168 | 0.7540 |
 | GloVe(300) and fastText and word2vec| 0.2 | __0.8667__ | __0.9156__ | __0.8228__ | __0.7648__ |
+
 
