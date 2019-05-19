@@ -1,7 +1,7 @@
 # **Members**
+* [Uğurcan Arıkan](https://github.com/ugurcanarikan)
 * [Suzan Uskudarli](https://github.com/uskudarli)
 * [Onur Güngör](https://github.com/onurgu)
-* [Uğurcan Arıkan](https://github.com/ugurcanarikan)
 
 # **Meeting Notes**
 * [Meeting Note #1 - 28.02.2019](https://github.com/derlem/kanarya/wiki/Meeting-Note-%231----28.02.2019)
