@@ -35,7 +35,7 @@
 | GloVe(300) and fastText | 0.05 | 0.8264 | 0.8542 | 0.8003 | 0.7041 |
 | GloVe(300) and fastText | 0.1 | 0.8374 | 0.8648 | 0.8116 | 0.7202 |
 | GloVe(300) and fastText | 0.15 | 0.8595 | 0.9116 | 0.8131 | 0.7537 |
-| GloVe(300) and fastText | 0.2 | 0.8605 | 0.9055 | 0.8198 | 0.7552 |
+| GloVe(300) and fastText | 0.2 | 0.8605 | 0.9055 | 0.8198 | 0.7552 | 0.66 |
 | GloVe(300) and word2vec | 0.2 | 0.8563 | 0.8979 | 0.8183 | 0.7486 |
 | GloVe(300) and fastText and word2vec| 0.1 | 0.8548 | 0.8983 | 0.8153 | 0.7464 |
 | GloVe(300) and fastText and word2vec| 0.15 | 0.8597 | 0.9074 | 0.8168 | 0.7540 |
