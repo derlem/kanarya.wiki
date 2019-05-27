@@ -42,3 +42,19 @@
 | GloVe(300) and fastText and word2vec| 0.2 | __0.8667__ | __0.9156__ | __0.8228__ | __0.7648__ | 0.65 |
 
 
+## Comparison Methods
+
+Those are the methods that don't use semantic analysis but follows the same syntactic rule.
+
+Model 1: Always disjoint 'de/da', if the word ends with 'de' or 'da' mark it as having error
+
+Model 2: Always joint 'de/da', if the word is 'de' or 'da' mark it as having error
+
+| Model | True positive | True negative | False positive | False negative | 
+|:-:|:-:|:-:|:-:|:-:|
+| Model 1 | 3521 | 6828 | 29692 | 10194 |
+| Model 2 | 10194 | 29692 | 6828 | 3521 | 
+| Model 3 |  |  |  |  | 
+
+
+
