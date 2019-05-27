@@ -52,6 +52,7 @@
 | fastText and word2vec | 0.2 | 0.69 |
 | GloVe(300) fastText and word2vec | 0.2 | 0.65 |  
 | Google and Firefix Spell Checker |  | 0.27 |  
+| ITU NLP Pipeline |  | 0.0 |  
 ## Comparison Methods
 
 Those are the methods that don't use semantic analysis but follows the same syntactic rule.
