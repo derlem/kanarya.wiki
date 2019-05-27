@@ -41,7 +41,17 @@
 | GloVe(300) and fastText and word2vec| 0.15 | 0.8597 | 0.9074 | 0.8168 | 0.7540 |
 | GloVe(300) and fastText and word2vec| 0.2 | __0.8667__ | __0.9156__ | __0.8228__ | __0.7648__ | 0.65 |
 
-
+## Zor Cumleler Accuracy
+| Embedding | Learning r. | zor_cumleler accuracy
+|:-:|:-:|:-:|
+| GloVe(300) | 0.2 | 0.55 | 
+| fastText | 0.2 | 0.64 | 
+| word2vec | 0.2 | 0.71 | 
+| GloVe(300) and fastText | 0.2 | 0.66 | 
+| GloVe(300) and word2vec | 0.2 | 0.67 | 
+| fastText and word2vec | 0.2 | 0.69 |
+| GloVe(300) fastText and word2vec | 0.2 | 0.65 |  
+| Google and Firefix Spell Checker |  | 0.27 |  
 ## Comparison Methods
 
 Those are the methods that don't use semantic analysis but follows the same syntactic rule.
