@@ -61,11 +61,11 @@ Model 1: Always disjoint 'de/da', if the word ends with 'de' or 'da' mark it as 
 
 Model 2: Always joint 'de/da', if the word is 'de' or 'da' mark it as having error
 
-| Model | True positive | True negative | False positive | False negative | 
-|:-:|:-:|:-:|:-:|:-:|
-| Model 1 | 3521 | 6828 | 29692 | 10194 |
-| Model 2 | 10194 | 29692 | 6828 | 3521 | 
-| Model 3 |  |  |  |  | 
+| Model | True positive | True negative | False positive | False negative | f1-score | precision | recall |
+|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
+| Model 1 | 3521 | 6828 | 29692 | 10194 | 0.15 | 0.1060 | 0.2567
+| Model 2 | 10194 | 29692 | 6828 | 3521 | 0.6633  | 0.5989 | 0.7432
+
 
 
 
