@@ -51,7 +51,9 @@
 | GloVe(300) and word2vec | 0.2 | 0.67 | 
 | fastText and word2vec | 0.2 | 0.69 |
 | GloVe(300) fastText and word2vec | 0.2 | 0.65 |  
-| Google and Firefix Spell Checker |  | 0.27 |  
+| Google Docs |  | 0.34 |  
+| Microsoft Office |  | 0.29 |
+| LibreOffice |  | 0.0 |    
 | ITU NLP Pipeline |  | 0.0 |  
 ## Comparison Methods
 
